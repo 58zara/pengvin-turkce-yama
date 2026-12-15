@@ -78,9 +78,9 @@ Larp/
         └── *.tsv
 ```
 
-![Larp klasörünün bin dizininde tr_yama, larp.exe ve winmm.dll yan yana](https://github.com/user-attachments/assets/a43f2a90-de4e-4e45-8b7c-4dc0448818cf)
+![Larp klasörünün bin dizininde tr_yama, larp.exe ve winmm.dll yan yana](https://raw.githubusercontent.com/emretascii/gta6-tr-yama/main/.github/assets/larp-bin.png)
 
-*Örnek kurulumumuzda yeşil satırlar yamayla eklenen iki öğeyi gösteriyor. Sizde sürücü harfi ve ana klasörün adı farklı olabilir.*
+*Yeşil satırlar yamayla eklenen iki öğeyi gösteriyor. [Klasör görselini tam boy açın](https://github.com/emretascii/gta6-tr-yama/blob/main/.github/assets/larp-bin.png).*
 
 Her zamanki gibi `series-x.cmd` veya `series-s.cmd` ile başlatın. larp penceresinde `winmm.dll` satırında `proxy beside larp` yazıyorsa yama dosyası yüklenmiştir.
 
