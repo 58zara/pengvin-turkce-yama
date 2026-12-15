@@ -1,19 +1,23 @@
 <div align="center">
 
-# GTA VI — Türkçe Yama
+# GTA VI PC - Türkçe Yama
 
-### 🆕 [larp (CNF-Larp) desteği eklendi!](#kurulum-larp)
+**`.exe` değiştirmeden çalışan, tamamen çevrimdışı (offline) açık kaynak GTA 6 Türkçe yaması.**
 
-**`.exe` değiştirmeden çalışan, tamamen çevrimdışı (offline) açık kaynak GTA VI Türkçe yaması.**
+GTA VI’nın PC portlarında menüleri, görev metinlerini ve altyazıları Türkçeye çevirir.
 
 [![Son Sürüm](https://img.shields.io/github/v/release/emretascii/gta6-tr-yama?label=S%C3%BCr%C3%BCm&color=16a34a&style=for-the-badge)](https://github.com/emretascii/gta6-tr-yama/releases/latest)
 [![Kapsam](https://img.shields.io/badge/Metin-572.462%20Sat%C4%B1r%20(%25100)-2563eb?style=for-the-badge)](#kapsam)
-[![larp](https://img.shields.io/badge/larp-v1.1%20%2F%20v1.2%20Uyumlu-7c3aed?style=for-the-badge)](#kurulum-larp)
-[![EXE Değişikliği](https://img.shields.io/badge/EXE%20De%C4%9Fi%C5%9Fikli%C4%9Fi-Yok-0f766e?style=for-the-badge)](#kurulum-larp)
-[![Lisans](https://img.shields.io/github/license/emretascii/gta6-tr-yama?label=Lisans&style=for-the-badge)](LICENSE)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F56%20Temiz-16a34a?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/2c89921ae7e274fd91e3fdef825eb602f83a7873de9d7a5ac4590eba2a8a870d)
+[![Lisans](https://img.shields.io/github/license/emretascii/gta6-tr-yama?label=Lisans&style=for-the-badge)](LICENSE)<br>
+[![LarpCity kurulumu](https://img.shields.io/badge/LarpCity-Kurulum-7c3aed?style=for-the-badge)](#larpcity-cnf-larp)
+[![VODKA kurulumu](https://img.shields.io/badge/VODKA-Kurulum-4f46e5?style=for-the-badge)](#vodka-launcher)
+[![PortWatch portları](https://img.shields.io/badge/PortWatch-Portlar-0369a1?style=for-the-badge)](#diğer-portwatch-portları)<br>
+[![EXE Değişikliği](https://img.shields.io/badge/EXE%20De%C4%9Fi%C5%9Fikli%C4%9Fi-Yok-0f766e?style=for-the-badge)](#öne-çıkanlar)
+[![VirusTotal v1.0.1 · Önceki tarama 0/56](https://img.shields.io/badge/VirusTotal%20v1.0.1-0%2F56-16a34a?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/2c89921ae7e274fd91e3fdef825eb602f83a7873de9d7a5ac4590eba2a8a870d)
 
-[**En Son Sürümü İndir (`GTA6-TR-Yama.zip`)**](https://github.com/emretascii/gta6-tr-yama/releases/latest)
+[**En Son Sürümü İndir (`GTA6-TR-Yama.zip`)**](https://github.com/emretascii/gta6-tr-yama/releases/latest/download/GTA6-TR-Yama.zip)
+
+[Hızlı Kurulum](#hızlı-kurulum) · [Videolu Anlatımlar](#videolu-anlatımlar) · [Sorun Giderme](#sorun-giderme) · [Yıldız Geçmişi](#yıldız-geçmişi)
 
 </div>
 
@@ -31,96 +35,268 @@ Milyar dolarlık bütçeye Türkçe sığmadı; biz **572.462 satırı** sığd�
 
 ## Öne Çıkanlar
 
-- **larp ile hazır:** [larp](https://github.com/gamingwithhomie/larp/releases/latest) (CNF-Larp), `bin` klasöründeki `winmm.dll` dosyasını açılışta kendisi yükler. Yamayı bir kez kurarsınız, larp güncellemelerinde yerinde kalır.
-- **Sıfır `.exe` değişikliği:** `larp.exe`, `game_scarlett_master.exe` veya `victory.exe` dosyalarına dokunmaz.
-- **Tamamen çevrimdışı:** İnternet bağlantısı veya oto-çeviri kullanmaz; tüm çeviriler yereldeki `.tsv` dosyalarından anında yüklenir, FPS kaybı oluşturmaz.
-- **Doğal ve sansürsüz yerelleştirme:** Sokak dili, argo ve Rockstar mizahı bağlama uygun, yumuşatılmadan çevrilmiştir; tüm oyun içi tuş/ikon/renk etiketleri (`~INPUT_...~`, `~BLIP_...~`) birebir korunur.
-- **Kolayca kaldırılır:** Hiçbir orijinal dosyanın üzerine yazmaz.
+- **Tek paket, farklı portlar.** [LarpCity](#larpcity-cnf-larp), [VODKA Launcher](#vodka-launcher) ve [diğer portlar](#diğer-portwatch-portları) için aynı ZIP’i indirin. Kullandığınız porta göre hedef klasörü seçin.
+- **`.exe` dosyaları değişmez.** Oyun ve başlatıcı dosyalarınız olduğu gibi kalır.
+- **572.462 Türkçe metin.** Yama, çevirileri bilgisayarınızdaki `.tsv` dosyalarından okur.
+- **Sokak dili ve Rockstar mizahı korunur.** Argo ve diyaloglar bağlama göre çevrilir. Tuş, simge ve renk etiketleri olduğu gibi kalır.
+- **Kolayca kaldırılır.** Yalnızca yamayla eklediğiniz [iki öğeyi kaldırmanız](#güncelleme-ve-kaldırma) yeterli.
 
 ---
 
-## Kurulum (larp)
+# Hızlı Kurulum
 
-1. [**Releases**](https://github.com/emretascii/gta6-tr-yama/releases/latest) sayfasından `GTA6-TR-Yama.zip` dosyasını indirin.
-2. ZIP içindeki **`winmm.dll`** dosyasını ve **`tr_yama`** klasörünü larp'ın **`bin`** klasörüne, **`larp.exe` dosyasının yanına** atın. Oyun klasörüne (`game_scarlett_master.exe` yanına) değil:
+1. Oyunu kapatın ve [GTA6-TR-Yama.zip](https://github.com/emretascii/gta6-tr-yama/releases/latest/download/GTA6-TR-Yama.zip) dosyasını indirin. ZIP’i açın.
+2. **`winmm.dll` dosyasını ve `tr_yama` klasörünü birlikte** aşağıdaki tabloda gösterilen yere kopyalayın. LarpCity’yi Linux’ta kullanıyorsanız [dosya adını da değiştirin](#linux-ve-proton).
+3. Oyunu her zamanki gibi açın. Duraklatma menüsünü açıp metinlerin Türkçe olduğunu kontrol edin.
+4. **Türkçe harfler (UTF-8, isteğe bağlı).** `ğ, ş, ı, İ` harflerini görmek için `tr_yama\tr_yama.ini` dosyasında **`safe_font = 0`** yapıp oyunu yeniden başlatın. Bazı kelimelerde, özellikle büyük başlıklarda, harfler eksik veya hatalı görünebilir. Böyle bir durumda varsayılan **`safe_font = 1`** ayarına dönün. [Ayrıntılar](#türkçe-harfler-ş-ı-ğ-i̇-görünmüyorsa)
+
+| Hangi portu kullanıyorsunuz? | Dosyaları nereye kopyalayacaksınız? |
+| --- | --- |
+| [LarpCity / CNF-Larp (Windows)](#larpcity-cnf-larp) | `Larp\bin` içinde `larp.exe` dosyasının yanına. |
+| [VODKA Launcher](#vodka-launcher) | **Modlar → Klasörü aç** ile açılan `mods` klasörüne. |
+| [Americas Launcher](#americas-launcher) | **Modlar → Klasörler** altında kullandığınız portun mod klasörüne. |
+| [VIctory, Darner, Leonida ve diğer PortWatch portları](#diğer-portwatch-portları) | [Port listesinde](#diğer-portwatch-portları) kendi sürümünüzün satırına bakın. |
+| [LarpCity (Linux / Proton)](#linux-ve-proton) | `winmm.dll` dosyasının adını `tr_yama.asi` yapıp `tr_yama` klasörüyle birlikte `Larp/mods/` içine. |
+
+> **Doğru yerleşim** · `tr_yama` klasörünü açtığınızda doğrudan `tr_yama.ini` ve `.tsv` dosyalarını görmelisiniz. Aynı port için yamayı tek bir klasöre kurun.
+
+<a name="kurulum-larp"></a>
+
+### LarpCity (CNF-Larp)
+
+Windows’ta [LarpCity](https://github.com/larpcity/larp/blob/main/docs/setup-and-quickstart.md) veya CNF-Larp kullanıyorsanız `series-x.cmd` ve `series-s.cmd` dosyalarının olduğu klasörü açın. İçindeki **`bin`** klasöründe **`larp.exe`** dosyasını bulun. ZIP’ten çıkardığınız iki öğeyi buraya kopyalayın.
 
 ```text
 Larp/
-├── configure.cmd
 ├── series-s.cmd
 ├── series-x.cmd
 └── bin/
-    ├── larp.exe                 (değişmez)
-    ├── dlss/  fsr/  shader-replace/ ...
-    ├── winmm.dll                ◄── BURAYA ATIN
-    └── tr_yama/                 ◄── BURAYA ATIN
+    ├── larp.exe
+    ├── winmm.dll
+    └── tr_yama/
         ├── tr_yama.ini
-        ├── 01_ui_prompts.tsv
-        ├── 02_gameplay_messages.tsv
-        ├── 03_world_articles.tsv
-        ├── 04_missions_gameplay.tsv
-        ├── 05_world_items_social.tsv
-        ├── 06_story_subtitles.tsv
-        └── 07_ped_dialogue.tsv
+        └── *.tsv
 ```
 
-3. Oyunu her zamanki gibi `series-x.cmd` veya `series-s.cmd` ile açın.
+![Larp klasörünün bin dizininde tr_yama, larp.exe ve winmm.dll yan yana](https://github.com/user-attachments/assets/a43f2a90-de4e-4e45-8b7c-4dc0448818cf)
 
-**Çalıştığını nasıl anlarım?**
-- larp penceresinde şu satır görünür: `mods           winmm.dll: ...\Larp\bin\winmm.dll (proxy beside larp, loaded now)`
-- `bin\tr_yama\tr_yama.log` dosyasında `hook installed` ve `active | ... entries=572462` satırları yazar.
+*Örnek kurulumumuzda yeşil satırlar yamayla eklenen iki öğeyi gösteriyor. Sizde sürücü harfi ve ana klasörün adı farklı olabilir.*
 
-> **İpucu:** larp'ın kendi menüsü de Türkçe. Oyunda **F10** menüsünden dili Türkçe yapabilir ya da `LARP_LANGUAGE=tr` ortam değişkenini kullanabilirsiniz.
+Her zamanki gibi `series-x.cmd` veya `series-s.cmd` ile başlatın. larp penceresinde `winmm.dll` satırında `proxy beside larp` yazıyorsa yama dosyası yüklenmiştir.
 
-### larp'ı güncellerken
-- larp'ı **UPDATE** paketini mevcut `Larp` klasörünün üstüne açarak güncellerseniz `winmm.dll` ve `tr_yama` yerinde kalır, bir şey yapmanız gerekmez.
-- larp'ı **FULL** paketle yeni bir klasöre kurarsanız bu iki öğeyi yeni klasörün `bin` klasörüne yeniden kopyalayın.
+> larp’ın kendi arayüzünü de Türkçe yapmak için **F10** menüsünden Türkçeyi seçin veya `LARP_LANGUAGE=tr` ayarını kullanın. Bu ayar yalnızca larp’ın dilini değiştirir.
 
-### MFG Unlocker ile çakışma
-- larp'ın **MFG Unlocker** seçeneği (F10 menüsü veya `LARP_MFG_UNLOCKER=1`) açıksa larp, `bin` klasöründeki `winmm.dll` dosyasını harici MFG Unlocker sanar ve RTX 40/50 için yerleşik kilit açıcısını kullanmaz. Yama kuruluyken bu seçeneği kapalı tutun.
-- Kendi `winmm.dll` dosyasıyla gelen harici MFG Unlocker (`mfg` klasörü) kullanıyorsanız larp yamanın `winmm.dll` dosyasını yüklemez, yani ikisi aynı anda çalışmaz.
+[▶ İBRAHİM ÖZDEMİR ile LarpCity’de yama kurulumu · 03:55](https://www.youtube.com/watch?v=8-BKHUG9byo&t=235s)
+
+### VODKA Launcher
+
+1. VODKA’da **Modlar → Yerel modlar → Klasörü aç** yolunu izleyin.
+2. Açılan `mods` klasörüne `winmm.dll` dosyasını ve `tr_yama` klasörünü kopyalayın.
+3. VODKA’ya dönüp **Yenile** düğmesine tıklayın. **Yerel modlar** ve **winmm.dll** seçenekleri açıkken **Oyna**’ya basın.
+
+```text
+VODKA/
+├── vodka-launcher.exe
+├── vodka.exe
+└── mods/
+    ├── winmm.dll
+    └── tr_yama/
+        ├── tr_yama.ini
+        └── *.tsv
+```
+
+**Modlar sekmesi yoksa** [VODKA](https://github.com/skuza-oss/vodka#mods) ve [vodka-rdna](https://github.com/VGLALALA/vodka-rdna#mods) için `vodka.exe` ile aynı dizindeki `mods` klasörünü kullanın.
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/user-attachments/assets/df6c8d69-a768-48ce-abfb-623ff2fbb283"><img src="https://github.com/user-attachments/assets/df6c8d69-a768-48ce-abfb-623ff2fbb283" alt="VODKA’da Modlar sekmesinden Klasörü aç düğmesine gidin" width="480"></a><br>
+<b>1. Modlar → Klasörü aç</b>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/user-attachments/assets/b9ede995-0429-4a35-a7f9-a4a43f6ac18e"><img src="https://github.com/user-attachments/assets/b9ede995-0429-4a35-a7f9-a4a43f6ac18e" alt="VODKA mods klasöründe tr_yama ve winmm.dll yan yana" width="480"></a><br>
+<b>2. İki öğeyi birlikte kopyalayın</b>
+</td>
+</tr>
+</table>
+
+Ekran görüntülerini [#6’da](https://github.com/emretascii/gta6-tr-yama/issues/6#issuecomment-7697451100) paylaşan [@codmobiletr](https://github.com/codmobiletr)’ye teşekkürler.
+
+[▶ BY Emirel ile VODKA’da yama kurulumu · 02:30](https://www.youtube.com/watch?v=mMItITWY0PU&t=150s)
+
+### Americas Launcher
+
+[Americas Launcher](https://github.com/isaac-btw/AmericasLauncher) içinde **Modlar → Klasörler** bölümünü açın. Oyunu hangi portla başlatıyorsanız o satırdaki **Mod klasörünü aç** simgesine tıklayın. Port `.dll` modlarını destekliyorsa `winmm.dll` ve `tr_yama` klasörünü buraya kopyalayın. Örneğin VODKA kullanıyorsanız VODKA satırını seçin. Port değiştirirseniz yeni portun klasörünü kontrol edin.
+
+## Videolu Anlatımlar
+
+Açıklamalarında bu depoya veya sürüm sayfamıza bağlantı veren içerik üreticilerine teşekkürler. 🙏
+
+> Videolardaki port sürümleri farklı olabilir. Güncel dosyalar için [son sürümü indirin](https://github.com/emretascii/gta6-tr-yama/releases/latest). Menü veya klasör adları değiştiyse [yazılı kurulumu](#hızlı-kurulum) izleyin.
+
+<table>
+<tr>
+<td align="center" width="50%" valign="top">
+<a href="https://www.youtube.com/watch?v=RjWD7mM8mHk"><img src="https://img.youtube.com/vi/RjWD7mM8mHk/mqdefault.jpg" alt="KatanaXS · CNF-Larp ve Türkçe yama kurulumu" width="320"></a><br>
+<a href="https://www.youtube.com/watch?v=RjWD7mM8mHk"><b>KatanaXS</b></a> · 15:11<br>
+CNF-Larp ve Türkçe yama kurulumu
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://www.youtube.com/watch?v=mMItITWY0PU"><img src="https://img.youtube.com/vi/mMItITWY0PU/mqdefault.jpg" alt="BY Emirel · VODKA v0.7.0" width="320"></a><br>
+<a href="https://www.youtube.com/watch?v=mMItITWY0PU"><b>BY Emirel</b></a> · 7:06<br>
+VODKA v0.7.0 · <a href="https://www.youtube.com/watch?v=mMItITWY0PU&amp;t=150s">Yama 02:30</a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top">
+<a href="https://www.youtube.com/watch?v=8-BKHUG9byo"><img src="https://img.youtube.com/vi/8-BKHUG9byo/mqdefault.jpg" alt="İBRAHİM ÖZDEMİR · LarpCity" width="320"></a><br>
+<a href="https://www.youtube.com/watch?v=8-BKHUG9byo"><b>İBRAHİM ÖZDEMİR</b></a> · 8:42<br>
+LarpCity · <a href="https://www.youtube.com/watch?v=8-BKHUG9byo&amp;t=235s">Yama 03:55</a>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://www.youtube.com/watch?v=2BpDXcpak6U"><img src="https://img.youtube.com/vi/2BpDXcpak6U/mqdefault.jpg" alt="maxyFPS · Americas Launcher ile kurulum" width="320"></a><br>
+<a href="https://www.youtube.com/watch?v=2BpDXcpak6U"><b>maxyFPS</b></a> · 5:26<br>
+Americas Launcher ile kurulum
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top">
+<a href="https://www.youtube.com/watch?v=gOOnLdFSw_Y"><img src="https://img.youtube.com/vi/gOOnLdFSw_Y/mqdefault.jpg" alt="Sercan DURDU · larp ve diğer portlar" width="320"></a><br>
+<a href="https://www.youtube.com/watch?v=gOOnLdFSw_Y"><b>Sercan DURDU</b></a> · 1:41<br>
+larp ve diğer portlar
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://www.youtube.com/watch?v=ai0q8aCQVDY"><img src="https://img.youtube.com/vi/ai0q8aCQVDY/mqdefault.jpg" alt="LumexTr · VODKA ve grafik ayarları" width="320"></a><br>
+<a href="https://www.youtube.com/watch?v=ai0q8aCQVDY"><b>LumexTr</b></a> · 10:01<br>
+VODKA ve grafik ayarları
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top">
+<a href="https://www.youtube.com/watch?v=rzJdPVgTvug"><img src="https://img.youtube.com/vi/rzJdPVgTvug/mqdefault.jpg" alt="twyzz · İki dakikada Türkçe yama" width="320"></a><br>
+<a href="https://www.youtube.com/watch?v=rzJdPVgTvug"><b>twyzz</b></a> · 1:54<br>
+İki dakikada Türkçe yama
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://www.youtube.com/watch?v=P10xb8ziLGk"><img src="https://img.youtube.com/vi/P10xb8ziLGk/mqdefault.jpg" alt="LOCES · Bir dakikada kurulum" width="320"></a><br>
+<a href="https://www.youtube.com/watch?v=P10xb8ziLGk"><b>LOCES</b></a> · 0:59<br>
+Bir dakikada kurulum
+</td>
+</tr>
+</table>
+
+---
+
+### Diğer PortWatch portları
+
+[PortWatch VI](https://portwatch-vi.xyz/) üzerinden farklı bir port seçtiyseniz yine aynı ZIP’i kullanın. Bazı portlar modları özel bir klasörden, bazıları da oyunu çalıştıran `.exe` dosyasının yanından yükler.
+
+> Bu liste portların mod yükleme yollarını gösterir. Her sürümde oyun içi uyumluluk doğrulanmadı. Windows’ta `%LOCALAPPDATA%` ile başlayan yolları Dosya Gezgini’nin adres çubuğuna yapıştırabilirsiniz.
+
+| Port | `winmm.dll` ve `tr_yama` için hedef |
+| --- | --- |
+| [vodka-rdna](https://github.com/VGLALALA/vodka-rdna#mods), [RadeonVI](https://github.com/Andbal23/RadeonVI) | `vodka.exe` yanındaki `mods` klasörü. |
+| [Darner](https://git.gtahub.st/TrustNo1/Darner/src/branch/main/docs/controls-and-input.md) | `%LOCALAPPDATA%\darner\mods` |
+| VIctory, [kilo-nvidia](https://github.com/Kiloutre/kilo-nvidia) | `victory.exe` ile aynı klasör. |
+| [VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) | `run.sh` ile başlatıyorsanız `local/mods/`. `VICTORY_MODS_DIR` ayarlıysa orada belirtilen klasör. |
+| [Leonida / Mandy](https://github.com/emretascii/gta6-tr-yama/issues/1#issuecomment-7469242919) | `leonida.exe` ile aynı klasör. Bu portta sonuç henüz doğrulanmadı. |
+| [Project ReVIve / VictoryX](https://github.com/VictoryX-dev/Revive) | **Mods → Open mods folder**. Kopyaladıktan sonra `winmm.dll` etkin olmalı. |
+| [MiniXS / MiniVI](https://github.com/Androtim/MiniXS) | `MiniXS.exe` yanındaki `mods` klasörü. |
+| [DarlingLucia](https://github.com/Praisser/DarlingLucia) | Başlatıcının veri klasöründeki `Mods` klasörü. Yerel modları etkinleştirin. |
+| [Ravana](https://github.com/iamsandakelum/ravana#mods) | `ravana.exe` yanındaki `mods` klasörü. |
+| [miamiVice](https://github.com/arshiatxd/miamiVice) | `%LOCALAPPDATA%\miamivice\mods` |
+| [nocx](https://github.com/wtalal7025/nocx) | `%LOCALAPPDATA%\nocx\mods` |
+| [Palmline](https://github.com/DismalWraps/Palmline), [Hyperport](https://github.com/mr-zetra/hyperport) | `palmline.exe` veya `Hyperport.exe` yanındaki `mods` klasörü. |
+| [ctavi](https://github.com/hacktymusprime/ctavi) | `%LOCALAPPDATA%\ctavi\mods` |
+| [Omega-VI](https://github.com/NitricAcidDev/Omega-VI) | `%LOCALAPPDATA%\Omega\darner\mods` |
+| [VI-AIO](https://github.com/elaaabozak/VI-AIO) | `Content\mods`. Tek oyunculu modda **Settings → Mods** seçeneğini açın. |
+| [Smoothlarp](https://github.com/a76374915-coder/smoothlarp), [larp-amd](https://github.com/iceboerg00/larp-amd), [larp-amd-rdna1](https://github.com/my-git-mirrors/larp-amd-rdna1), [larp-amd-rx6000-21x9-custom](https://github.com/Jarvis-69/larp-amd-rx6000-21x9-custom), [ProjectMattia](https://github.com/wehatemattia/ProjectMattia), [K0rruptt](https://github.com/Korruptt-cd/K0rruptt) | `bin\larp.exe` bulunan paketlerde [larp adımlarını](#larpcity-cnf-larp) izleyin. |
+| [tequila](https://github.com/neon-agi/tequila) | `runner\bin` içinde `larp.exe` dosyasının yanı. |
+| [clancy-larp](https://github.com/ka1qux/clancy-larp), [Flint-VI](https://github.com/VexFlint/Flint-VI), [vcrr](https://github.com/sh4rron/vcrr) | Sırasıyla `clancy.exe`, `flint-vi.exe` veya `vcrr.exe` ile aynı klasör. |
+| [Kestrel](https://github.com/AGVibecoder/Kestrel), [kestrel-next](https://github.com/niansi12580/kestrel-next), [thanos-larp](https://github.com/LovelyCrybaby/thanos-larp), [DelusionFix](https://github.com/DelusionalWizard/DelusionFix), [LimberDev](https://github.com/rxmanocontact-del/LimberDev-main), [VIvid-8GB](https://github.com/Awakelol/VIvid-8GB), [vigilante](https://github.com/vi-gilante/vigilante), [Port.live](https://github.com/t11248729-crypto/Port.live) | Portun ana klasöründe, `bin` ile aynı düzeydeki `mods` klasörü. |
+
+<details>
+<summary><b>Portunuzu tabloda bulamadınız mı?</b> · JustCity, Gimmzy, larp-xmem ve diğerleri</summary>
+
+15 Aralık 2026 itibarıyla [PortWatch listesindeki](https://portwatch-vi.xyz/data/community.json) şu portlar için yama klasörünü doğrulayamadık.
+
+- victory-bogdy, victory-sauque1, victory-rx580, VIctory-SandBar
+- JustCity, Gimmzy, larp-xmem, sixmoon2, fatality
+- GTA-VI-PORT-LATOR, port-gellhorn, bandaid, Boxon, yotikz
+
+Kullandığınız sürümün kurulum rehberinde `.dll` modlarının nasıl yüklendiğine bakın. Bir mod klasörü belirtilmişse `winmm.dll` ve `tr_yama` klasörünü birlikte oraya kopyalayın. Oyunu yeniden başlatıp `tr_yama` içinde `tr_yama.log` dosyasını arayın. Portun kendi mod menüsünün olması, harici DLL dosyalarını yükleyebildiği anlamına gelmez.
+
+Emin olamazsanız [port adını, sürümünü ve depo bağlantısını paylaşın](https://github.com/emretascii/gta6-tr-yama/issues/new). Kurulum sizde çalıştıysa kullandığınız klasörü de yazabilirsiniz.
+
+</details>
+
+### Linux ve Proton
+
+✅ **Kullanıcı tarafından doğrulandı.** [@freek1e, #5’te](https://github.com/emretascii/gta6-tr-yama/issues/5#issuecomment-7558958170) yamayı `mods` klasörüne `.asi` olarak kurduğunda çalıştığını bildirdi.
+
+LarpCity’yi Linux’ta Proton veya Wine ile çalıştırıyorsanız aynı ZIP’i kullanın.
+
+1. `Larp` ana klasöründe, `bin` ile aynı düzeyde `mods` klasörünü açın. Yoksa oluşturun.
+2. ZIP’ten çıkardığınız `winmm.dll` dosyasının adını uzantısıyla birlikte **`tr_yama.asi`** olarak değiştirin.
+3. `tr_yama.asi` dosyasını ve `tr_yama` klasörünü `mods/` içine taşıyın. Daha önce Windows yöntemini denediyseniz yamanın `bin/winmm.dll` kopyasını kaldırın.
+4. Oyunu yeniden başlatın. `Larp/mods/tr_yama/tr_yama.log` dosyasını kontrol edin.
+
+```text
+Larp/
+├── bin/
+└── mods/
+    ├── tr_yama.asi
+    └── tr_yama/
+        ├── tr_yama.ini
+        └── *.tsv
+```
+
+---
+
+## Sorun giderme
 
 ### Yama çalışmıyorsa (oyun İngilizce açılıyorsa)
-- larp penceresindeki `winmm.dll` satırına bakın. `proxy beside larp` yerine `Windows' own`, `NOT in use` veya `MFG Unlocker` yazıyorsa yamanın DLL'i yüklenmemiştir.
-- Başka başlatıcılardan (VIctory, Darner vb.) kalan dosyaları, larp'ın `mfg` klasöründeki `winmm.dll`'yi ve başka mod yükleyicileri kaldırın; larp'ı temiz kurup yamayı yalnızca `Larp\bin` klasörüne atın.
-- `bin\tr_yama\tr_yama.ini` içinde `enabled = 1` olduğundan emin olun.
-- `bin\tr_yama\tr_yama.log` hiç oluşmuyorsa DLL hiç yüklenmemiştir: Windows Defender karantinasına bakın ([aşağıda](#windows-defender-trojan-diyorsa-yanlış-alarm)).
-- Açılış ekranının sağ altındaki **"Player"** yazısı oyuncu profil adıdır, çevrilmez. Yamanın çalışıp çalışmadığını menülerden ve oyun içinden kontrol edin.
+
+Önce duraklatma menüsüne veya görev metinlerine bakın. Açılıştaki **Player** yazısı profil adıdır ve İngilizce kalır.
+
+- **Menüler de İngilizceyse** `tr_yama\tr_yama.ini` dosyasında `enabled = 1` ve `log = 1` ayarlarını kontrol edip oyunu yeniden başlatın. `tr_yama\tr_yama.log` dosyasının son satırlarında `hook installed`, `enabled=true` ve `entries=572462` ifadelerini arayın.
+- **Log oluşmadıysa** klasörün içinde ikinci bir `tr_yama` klasörü kalmadığını kontrol edin. VODKA’da **Konsol** bölümüne, larp’ta `winmm.dll` satırına bakın. larp’ta `Windows' own` veya `NOT in use` yazıyorsa yamanın DLL dosyası yüklenmemiş olabilir.
+- **Başka modlar da kullanıyorsanız** aynı adlı bir `winmm.dll` dosyasının üzerine yazmayın. [#2’deki kullanıcı](https://github.com/emretascii/gta6-tr-yama/issues/2#issuecomment-7459675995) ayrı bir larp kurulumunda yalnızca yamayı kullanarak sorunu çözdü.
+- **Sorun sürüyorsa** [issue açarken](https://github.com/emretascii/gta6-tr-yama/issues/new) işletim sisteminizi, portun adını ve sürümünü, yamayı koyduğunuz klasörü ve varsa logun son satırlarını paylaşın. Kişisel bilgileri ve kullanıcı adınızı gizleyin.
+
+### MFG Unlocker ile çakışma
+
+larp’ın **MFG Unlocker** seçeneği açıkken `bin\winmm.dll` dosyası harici MFG Unlocker olarak algılanabilir. Bu durumda F10 menüsünden MFG Unlocker’ı kapatıp yeniden deneyin. Harici MFG Unlocker da `winmm.dll` kullanıyorsa iki dosyayı aynı klasörde tutamazsınız.
 
 ### Türkçe harfler (ş, ı, ğ, İ) görünmüyorsa
-- `safe_font = 1` iken yama bu harfleri **bilerek** `s, i, g, I` olarak yazar. Gerçek Türkçe harfler için `bin\tr_yama\tr_yama.ini` içinde **`safe_font = 0`** yapın: menüler, altyazılar ve HUD Türkçe harfleri gösterir.
-- Oyunun tam ekran büyük başlık fontunda (ör. "BAŞARISIZ", "YAKALANDIN") Türkçe harfler yoktur; bu yazılarda o harfler kaybolur. Font dosyalarını değiştirmek Rockstar verisi dağıtmak demek olduğu için yama fonta dokunmaz.
 
-### Diğer başlatıcılar (VIctory, Leonida)
-Dosyaları her zaman **oyunu çalıştıran programın** yanına koyun, ayrı bir başlatıcı (launcher) uygulamasının klasörüne değil:
-- **VIctory:** `victory.exe` dosyasının yanına; oyunu `victory.exe` üzerinden açın.
-- **Leonida (Mandy):** `leonida.exe` dosyasının yanına. `leonida.exe` de `winmm.dll` dosyasını kendisi yükler ve oyunu Windows'un yükleyicisiyle açar; yine de Leonida'da biz denemedik, `tr_yama.log` oluşmuyorsa issue açın.
+Varsayılan `safe_font = 1` ayarı `ğ, ş, ı, İ` harflerini `g, s, i, I` olarak gösterir. Türkçe harfleri kullanmak için `tr_yama\tr_yama.ini` dosyasında **`safe_font = 0`** yapıp oyunu yeniden başlatın. Bazı büyük başlıklarda harfler eksik görünürse ayarı tekrar `1` yapabilirsiniz. [Ayrıntılar (#3)](https://github.com/emretascii/gta6-tr-yama/issues/3#issuecomment-7469244232)
 
-### Kaldırma
-Yamayı attığınız klasörden (larp'ta `Larp\bin`) **`winmm.dll`** dosyasını ve **`tr_yama`** klasörünü silmeniz yeterlidir.
+### Windows Defender uyarı verirse
 
-### Windows Defender "Trojan" diyorsa (yanlış alarm)
+Windows Güvenliği’nde [Koruma geçmişini](https://support.microsoft.com/tr-tr/windows/security/windows-security/protection-history-in-the-windows-security-app) açıp hangi dosyanın işaretlendiğini kontrol edin. Kaynağından emin değilseniz dosyayı karantinada bırakın.
 
-Oyun açılırken Windows Defender `winmm.dll` dosyasını **`Trojan:Win32/Bearfoos.B!ml`** adıyla karantinaya alabilir. Bu bir **yanlış pozitiftir**:
+[v1.0.1 paketindeki](https://github.com/emretascii/gta6-tr-yama/releases/tag/v1.0.1) `winmm.dll` dosyasının SHA-256 değerini PowerShell’de `Get-FileHash .\winmm.dll -Algorithm SHA256` ile karşılaştırabilirsiniz.
 
-- Sondaki **`!ml`**, tespitin bilinen bir virüs imzasından değil, makine öğrenmesi *tahmininden* geldiğini gösterir. Yama, kendini Windows'un `winmm.dll` dosyası gibi tanıtıp oyunun metin fonksiyonuna kanca attığı için bu tahmine takılıyor; hile ve mod yükleyicilerin çoğu aynı sebeple işaretlenir.
-- **VirusTotal: 0/56**: Microsoft dahil hiçbir antivirüs motoru dosyayı zararlı bulmuyor: [tarama sonucu](https://www.virustotal.com/gui/file/2c89921ae7e274fd91e3fdef825eb602f83a7873de9d7a5ac4590eba2a8a870d).
-- Kaynak kodun tamamı bu depoda; isterseniz [kendiniz derleyin](#kaynaktan-derleme). İndirdiğiniz dosyanın bizimkiyle aynı olduğunu PowerShell'de `Get-FileHash winmm.dll` ile kontrol edebilirsiniz:
-  `2C89921AE7E274FD91E3FDEF825EB602F83A7873DE9D7A5AC4590EBA2A8A870D`
-
-**Çözüm:** Windows Güvenliği → Virüs ve tehdit koruması → Koruma geçmişi → ilgili kayıt → **Cihazda izin ver**. Ya da yönetici olarak açtığınız PowerShell'de yalnızca bu dosyayı hariç tutun (yolu kendi larp klasörünüze göre değiştirin):
-
-```powershell
-Add-MpPreference -ExclusionPath "C:\Oyunlar\Larp\bin\winmm.dll"
+```text
+2C89921AE7E274FD91E3FDEF825EB602F83A7873DE9D7A5AC4590EBA2A8A870D
 ```
 
-> Tüm klasörü değil, yalnızca `winmm.dll` dosyasını hariç tutun.
+Rozetteki **0/56**, [7 Aralık 2026 tarihli README’de](https://github.com/emretascii/gta6-tr-yama/blob/b69006bfac40c0e3913806d2891f040232456de2/README.md#windows-defender-trojan-diyorsa-yanlış-alarm) bu dosya için kaydedilen tarama sonucudur. [Güncel VirusTotal raporunu açın](https://www.virustotal.com/gui/file/2c89921ae7e274fd91e3fdef825eb602f83a7873de9d7a5ac4590eba2a8a870d).
+
+[Kaynaktan derleme](#kaynaktan-derleme)
+
+### Güncelleme ve kaldırma
+
+- **Portu güncellerken** aynı klasörü kullanıyorsanız yama dosyalarının yerinde olup olmadığını kontrol edin. Örneğin larp’ın **UPDATE** paketiyle dosyalar genellikle yerinde kalır. **FULL** paketi yeni bir klasöre açtıysanız yamayı yeni klasöre kurun.
+- **Yamayı güncellerken** özel ayarlarınız varsa `tr_yama.ini` dosyanızı yedekleyin ve yeni paketin [sürüm notlarını](https://github.com/emretascii/gta6-tr-yama/releases/latest) izleyin.
+- **Kaldırmak için** oyunu kapatıp yalnızca yamayla eklediğiniz `winmm.dll` dosyasını (LarpCity Linux’ta `tr_yama.asi`) ve `tr_yama` klasörünü kaldırın. Diğer modları ve `mods` klasörünü koruyun.
 
 ---
 
 ## Kapsam
 
-Oyundaki tüm `.rpf` arşivlerinden çıkarılan **2.347** İngilizce metin tablosunun tamamındaki **%100** çevrilebilir metinler — toplam **572.462** aktif Türkçe satır (hash) *(çevrilmeyen kalan 6.996 kayıt yalnızca boş satırlar, `10` / `???` / `+50%` gibi saf sayı-semboller ve 44 sosyal medya kullanıcı adıdır)*:
+Oyundaki **2.347 İngilizce metin tablosundan** çevrilebilir **572.462 kayıt** Türkçeye aktarıldı. Geriye kalan 6.996 kayıt boş satırlardan, yalnızca sayı veya sembol içeren ifadelerden ve 44 sosyal medya kullanıcı adından oluşuyor.
 
 | Dosya | Satır (Hash) | İçerik | Durum |
 | :--- | :---: | :--- | :---: |
@@ -132,7 +308,7 @@ Oyundaki tüm `.rpf` arşivlerinden çıkarılan **2.347** İngilizce metin tabl
 | `06_story_subtitles.tsv` | **249.731** | Ana hikâye ara sahne ve görev içi konuşma altyazıları (`story000.rpf` tamamı) | %100 |
 | `07_ped_dialogue.tsv` | **243.892** | Polis telsizleri, çeteler ve tüm sokak/NPC çevre konuşma altyazıları (`data.rpf` tamamı) | %100 |
 
-> **Hedef Sürüm:** `game_scarlett_master.exe` **v1.0.2.1** (Xbox Series; larp ve VIctory). Farklı bir derlemede dosya imzası eşleşmezse yükleyici kendini sessizce devre dışı bırakır ve oyunun çökmesini önler.
+> Yama `game_scarlett_master.exe` **v1.0.2.1** sürümünü hedefler. Başka bir sürümde beklenen kod eşleşmezse yama etkinleşmez.
 
 ---
 
@@ -141,9 +317,15 @@ Oyundaki tüm `.rpf` arşivlerinden çıkarılan **2.347** İngilizce metin tabl
 | Ayar | Varsayılan | Açıklama |
 | :--- | :---: | :--- |
 | `enabled` | `1` | Yamayı açar (`1`) veya kapatır (`0`). |
-| `safe_font` | `1` | `1`: `ğ, ş, ı, İ` harflerini `g, s, i, I` olarak yazar (`ç, ö, ü` korunur). `0`: Gerçek Türkçe harfler; menü, altyazı ve HUD'da sorunsuz görünür, **önerilen budur** ([ayrıntı](#türkçe-harfler-ş-ı-ğ-i̇-görünmüyorsa)). |
+| `safe_font` | `1` | `1` ile `ğ, ş, ı, İ` yerine `g, s, i, I` görünür. `0` ile [Türkçe harfleri](#türkçe-harfler-ş-ı-ğ-i̇-görünmüyorsa) kullanırsınız. |
 | `log` | `1` | Çalışma durumunu `tr_yama/tr_yama.log` dosyasına yazar. |
 | `dump_banks` | `0` | *Geliştiriciler için:* `1` yapıldığında belleğe yüklenen yeni metin bankalarını `tr_yama/dump_en.tsv` dosyasına döker. |
+
+---
+
+<a name="yıldız-geçmişi"></a>
+
+[![GitHub yıldızlarının tarihe göre artışı](https://api.star-history.com/svg?repos=emretascii/gta6-tr-yama&type=Date&legend=top-left)](https://star-history.com/#emretascii/gta6-tr-yama&Date)
 
 ---
 
