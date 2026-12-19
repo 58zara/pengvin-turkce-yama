@@ -1,46 +1,52 @@
-<div align="center">
+# PengVIn Türkçe Yama (`tr_yama`)
 
-    
-    
-## PengVIn Türkçe Yama (`tr_yama`)
-
-Release Link : https://github.com/58zara/gta6-tr-yama/releases/tag/1.0.0
+**Release Link:** [https://github.com/58zara/pengvin-turkce-yama/releases/tag/1.0.0](https://github.com/58zara/pengvin-turkce-yama/releases/tag/1.0.0)
 
 Linux üzerinde **PengVIn** framework'ü ile çalışan oyun için runtime Türkçe yama modudur. Orijinal oyun dosyalarını değiştirmez; bellek üzerinden metin pointer'larını (`+0x08` / `q[1]`) güvenli bir şekilde güncelleyerek çevirileri uygular.
 
 ---
+
 ## Kurulum (Hazır Paket)
 
 1. **Releases** sekmesinden güncel `tr_yama.zip` dosyasını indirin.
-2. Arşivi çıkarın ve **`tr_yama`** klasörünü doğrudan şu dizine kopyalayın:
-   ```text
-   ~/.local/share/PengVIn/mods/tr_yama/
+2. Arşivi çıkarın ve `tr_yama` klasörünü doğrudan şu dizine kopyalayın:
 
-3.PengVIn Launcher'ı açın ve oyunu Play with mods seçeneğiyle başlatın.
+```text
+~/.local/share/PengVIn/mods/tr_yama/
+```
+
+3. PengVIn Launcher'ı açın ve oyunu **Play with mods** seçeneğiyle başlatın.
+
 ---
 
 ## Kaynak Koddan Derlemek İsteyenler İçin
 
-Sisteminizde g++ ve PengVIn SDK başlık dosyaları kuruluysa:
+Sisteminizde `g++` ve PengVIn SDK başlık dosyaları kuruluysa:
 
+```bash
 cd ~/.local/share/PengVIn/mods/tr_yama
 g++ -std=c++17 -O2 -fPIC -shared -fvisibility=hidden -fvisibility-inlines-hidden \
     -fno-gnu-unique -Wl,-z,defs,-z,now,-z,relro \
     -I$HOME/.local/share/PengVIn/build/crates/pengvin-mod/include \
     -I$HOME/.local/share/PengVIn/build/mods/sdk/include \
     src/tr_yama.cpp -o libtr_yama.so
-    
+```
+
 ---
+
 ## Kaldırma
 
-Yamayı kaldırmak için ~/.local/share/PengVIn/mods/tr_yama klasörünü silmeniz yeterlidir.
+Yamayı kaldırmak için `~/.local/share/PengVIn/mods/tr_yama` klasörünü silmeniz yeterlidir.
+
+---
 
 ## Notlar ve Emeği Geçenler
 
-    Çeviri .tsv dosyalarının asıl emeği orijinal @emretascii'nin Türkçe yama projesine aittir.
+- Çeviri `.tsv` dosyalarının asıl emeği orijinal [@emretascii](https://github.com/emretascii)'nin Türkçe yama projesine aittir.
+- Bu sürümde PengVIn C++ hook yapısındaki donma/çökme sorunu iki aşamalı hook (`0x3758453` + `0x375845b`) ve struct içindeki `+0x08` string pointer yaması ile giderilmiştir.
 
-    Bu sürümde PengVIn C++ hook yapısındaki donma/çökme sorunu iki aşamalı hook (0x3758453 + 0x375845b) ve struct içindeki +0x08 string pointer yaması ile giderilmiştir.
 ---
 
 ## Yasal Uyarı
+
 Bu depo yalnızca açık kaynak bir proxy yükleyici ve topluluk Türkçe çeviri metinlerini içerir; hiçbir Rockstar Games ikili dosyası, `.rpf` arşivi veya telifli oyun verisi barındırmaz. Lisans: [MIT](LICENSE).
