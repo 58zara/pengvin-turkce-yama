@@ -1,6 +1,10 @@
 <div align="center">
+
+    
     
 ## PengVIn Türkçe Yama (`tr_yama`)
+
+Release Link : https://github.com/58zara/gta6-tr-yama/releases/tag/1.0.0
 
 Linux üzerinde **PengVIn** framework'ü ile çalışan oyun için runtime Türkçe yama modudur. Orijinal oyun dosyalarını değiştirmez; bellek üzerinden metin pointer'larını (`+0x08` / `q[1]`) güvenli bir şekilde güncelleyerek çevirileri uygular.
 
