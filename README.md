@@ -15,6 +15,8 @@ GTA VI’nın PC portlarında menüleri, görev metinlerini ve altyazıları Tü
 [![EXE Değişikliği](https://img.shields.io/badge/EXE%20De%C4%9Fi%C5%9Fikli%C4%9Fi-Yok-0f766e?style=for-the-badge)](#öne-çıkanlar)
 [![VirusTotal v1.0.1 · Önceki tarama 0/56](https://img.shields.io/badge/VirusTotal%20v1.0.1-0%2F56-16a34a?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/2c89921ae7e274fd91e3fdef825eb602f83a7873de9d7a5ac4590eba2a8a870d)
 
+<a href="https://github.com/emretascii/gta6-tr-yama/releases"><img alt="Toplam indirme sayısı" width="402" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Femretascii%2Fgta6-tr-yama%2Frozet%2Fdownloads.json&style=for-the-badge"></a>
+
 [**En Son Sürümü İndir (`GTA6-TR-Yama.zip`)**](https://github.com/emretascii/gta6-tr-yama/releases/latest/download/GTA6-TR-Yama.zip)
 
 [Hızlı Kurulum](#hızlı-kurulum) · [Videolu Anlatımlar](#videolu-anlatımlar) · [Sorun Giderme](#sorun-giderme) · [Yıldız Geçmişi](#yıldız-geçmişi)
@@ -211,6 +213,7 @@ Bir dakikada kurulum
 | [Omega-VI](https://github.com/NitricAcidDev/Omega-VI) | `%LOCALAPPDATA%\Omega\darner\mods` |
 | [VI-AIO](https://github.com/elaaabozak/VI-AIO) | `Content\mods`. Tek oyunculu modda **Settings → Mods** seçeneğini açın. |
 | [Smoothlarp](https://github.com/a76374915-coder/smoothlarp), [larp-amd](https://github.com/iceboerg00/larp-amd), [larp-amd-rdna1](https://github.com/my-git-mirrors/larp-amd-rdna1), [larp-amd-rx6000-21x9-custom](https://github.com/Jarvis-69/larp-amd-rx6000-21x9-custom), [ProjectMattia](https://github.com/wehatemattia/ProjectMattia), [K0rruptt](https://github.com/Korruptt-cd/K0rruptt) | `bin\larp.exe` bulunan paketlerde [larp adımlarını](#larpcity-cnf-larp) izleyin. |
+| [AMER](https://github.com/MorizBrasco/amer) | Ana klasörde, `bin` ile aynı düzeydeki `mods` klasörü. `winmm.dll` dosyasının adını **`tr_yama.dll`** yapın: RTX 30/20 kartlarda AMER’in kurduğu MFG Unlocker da `winmm.dll` adını kullanıyor. Bu çözüm henüz denenmedi. |
 | [tequila](https://github.com/neon-agi/tequila) | `runner\bin` içinde `larp.exe` dosyasının yanı. |
 | [clancy-larp](https://github.com/ka1qux/clancy-larp), [Flint-VI](https://github.com/VexFlint/Flint-VI), [vcrr](https://github.com/sh4rron/vcrr) | Sırasıyla `clancy.exe`, `flint-vi.exe` veya `vcrr.exe` ile aynı klasör. |
 | [Kestrel](https://github.com/AGVibecoder/Kestrel), [kestrel-next](https://github.com/niansi12580/kestrel-next), [thanos-larp](https://github.com/LovelyCrybaby/thanos-larp), [DelusionFix](https://github.com/DelusionalWizard/DelusionFix), [LimberDev](https://github.com/rxmanocontact-del/LimberDev-main), [VIvid-8GB](https://github.com/Awakelol/VIvid-8GB), [vigilante](https://github.com/vi-gilante/vigilante), [Port.live](https://github.com/t11248729-crypto/Port.live) | Portun ana klasöründe, `bin` ile aynı düzeydeki `mods` klasörü. |
@@ -266,7 +269,7 @@ Larp/
 
 ### MFG Unlocker ile çakışma
 
-larp’ın **MFG Unlocker** seçeneği açıkken `bin\winmm.dll` dosyası harici MFG Unlocker olarak algılanabilir. Bu durumda F10 menüsünden MFG Unlocker’ı kapatıp yeniden deneyin. Harici MFG Unlocker da `winmm.dll` kullanıyorsa iki dosyayı aynı klasörde tutamazsınız.
+larp’ın **MFG Unlocker** seçeneği açıkken `bin\winmm.dll` dosyası harici MFG Unlocker olarak algılanabilir. Bu durumda F10 menüsünden MFG Unlocker’ı kapatıp yeniden deneyin. Harici MFG Unlocker da `winmm.dll` kullanıyorsa iki dosyayı aynı klasörde tutamazsınız. Çözüm olarak yamanın `winmm.dll` dosyasının adını `tr_yama.dll` yapıp `tr_yama` klasörüyle birlikte ana klasördeki, `bin` ile aynı düzeydeki `mods` klasörüne koyabilirsiniz. larp bu klasördeki `.dll` modlarını da yükler. Bu çözüm henüz denenmedi.
 
 ### Türkçe harfler (ş, ı, ğ, İ) görünmüyorsa
 
@@ -351,6 +354,11 @@ cargo build --release
 ```
 
 </details>
+
+---
+
+## Çeviri Hakkında
+Bu yama bir makine çevirisidir. Metinler Google’ın **Gemini Neon (XHigh)** modeliyle çevrildi, ardından **Claude** ile gözden geçirilip düzeltildi. Yine de hatalı veya tuhaf çeviriler olabilir. Gördüğünüz hataları Türkçe metinle ve oyunda nerede çıktığıyla birlikte [issue açarak](https://github.com/emretascii/gta6-tr-yama/issues/new) bildirebilirsiniz.
 
 ---
 
