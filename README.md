@@ -15,13 +15,14 @@ Linux üzerinde **PengVIn** framework'ü ile çalışan oyun için runtime Türk
 2. Arşivi çıkarın ve **`tr_yama`** klasörünü doğrudan şu dizine kopyalayın:
    ```text
    ~/.local/share/PengVIn/mods/tr_yama/
+
+3.PengVIn Launcher'ı açın ve oyunu Play with mods seçeneğiyle başlatın.
 ---
 
 ## Kaynak Koddan Derlemek İsteyenler İçin
 
 Sisteminizde g++ ve PengVIn SDK başlık dosyaları kuruluysa:
 
-Bash
 cd ~/.local/share/PengVIn/mods/tr_yama
 g++ -std=c++17 -O2 -fPIC -shared -fvisibility=hidden -fvisibility-inlines-hidden \
     -fno-gnu-unique -Wl,-z,defs,-z,now,-z,relro \
@@ -33,9 +34,10 @@ g++ -std=c++17 -O2 -fPIC -shared -fvisibility=hidden -fvisibility-inlines-hidden
 ## Kaldırma
 
 Yamayı kaldırmak için ~/.local/share/PengVIn/mods/tr_yama klasörünü silmeniz yeterlidir.
-Notlar ve Emeği Geçenler
 
-    Çeviri .tsv dosyalarının asıl emeği orijinal Türkçe yama projesine aittir.
+## Notlar ve Emeği Geçenler
+
+    Çeviri .tsv dosyalarının asıl emeği orijinal @emretascii'nin Türkçe yama projesine aittir.
 
     Bu sürümde PengVIn C++ hook yapısındaki donma/çökme sorunu iki aşamalı hook (0x3758453 + 0x375845b) ve struct içindeki +0x08 string pointer yaması ile giderilmiştir.
 ---
