@@ -1,0 +1,96 @@
+settings = "pengvin"
+
+[audio]
+speakers = "auto"
+
+[display]
+advanced_graphics = true
+aspect_ratio = "auto"
+frame_generation = "xefg"
+frame_interval = 14.286
+output = "2560x1440"
+perf_hud = "mini"
+texture_detail = "full"
+upscaler = "fsr4"
+upscaler_quality = "quality"
+window_system = "auto"
+
+[graphics]
+alpha_transmission = "high"
+ambient_lighting_quality = "medium"
+bvh_quality = "medium"
+damage_models_enabled = true
+decal_quality = "high"
+decoration_resolution_shift = 0
+deepsurface_quality = "high"
+directional_screen_space_shadow_quality = 0.0
+fur_display_quality = "medium"
+global_illumination_quality = "high"
+grass_lod = 1.0
+hair_gpu_memory_budget = "high"
+hair_quality = "high"
+hair_simulation_quality = "medium"
+imposter_quality = "medium"
+local_shadow_quality = "low"
+lod_scale = 1.0
+manual_mip_bias = 0.0
+max_tex_upgrades_per_frame = 5
+mirror_quality = "high"
+motion_blur = true
+motion_blur_limit = 16.0
+motion_blur_scale = 1.25
+particle_lighting_quality = "high"
+particle_quality = "medium"
+pom_quality = "medium"
+preset = "ps5_pro"
+reflection_quality = "medium"
+rt_directional_shadows = "low"
+rt_dynamic_shadows = false
+rt_local_shadows = "low"
+rt_lod_light_shadows = false
+scattering_volume_quality = "medium"
+shadow_alpha_shadow_quality = "high"
+shadow_alpha_tinted_shadows = true
+shadow_grass_shadows = "medium"
+shadow_long_shadows = false
+shadow_particle_shadows = true
+shadow_soft_shadows = "high"
+sharpen_enabled = false
+ssro_sample_count = 2
+subsurface_scatter_quality = "high"
+sun_shadow_quality = "low"
+terrain_quality = "medium"
+terrain_shadow_quality = "medium"
+tessellation = "high"
+texture_quality = "ultra"
+timecycle_quality = "medium"
+transfer_queues_enabled = true
+tree_quality = "medium"
+tree_tessellation_enabled = false
+vehicle_hd_count = 1
+vehicle_lod_bias = 0.0
+vehicle_max_texture_quality = "ultra"
+volumetrics_lighting_quality = "medium"
+volumetrics_raymarch_quality = "medium"
+volumetrics_raymarch_resolution_unclamped = false
+vrs_enabled = false
+water_lighting_quality = "high"
+water_reflection_res_x = 512
+water_reflection_res_y = 256
+water_reflection_ssr = true
+water_simulation_quality = "high"
+water_surface_wave_sim_quality = "high"
+water_tessellation_quality = "low"
+weapon_max_texture_quality = "medium"
+world_height_shadow_quality = 0.0
+
+[input]
+key_binds = "built-in"
+
+[run]
+compile_keep_free = "4G"
+precompile = "all"
+
+[title]
+affinity = "all"
+console = "series-x"
