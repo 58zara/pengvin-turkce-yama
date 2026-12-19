@@ -1,0 +1,5 @@
+name = "GTA VI Türkçe Yama"
+version = "1.0.2.1"
+author = "Mustafa"
+description = "7 .tsv çeviri dosyasını PengVIn üzerinde native .so olarak yükler."
+library = "libtr_yama.so"
