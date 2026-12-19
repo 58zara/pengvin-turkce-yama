@@ -40,6 +40,17 @@ Yamayı kaldırmak için `~/.local/share/PengVIn/mods/tr_yama` klasörünü silm
 
 ---
 
+
+## Önerilen Grafik Ayarları (PS5 PRO ön ayarlı)(`.toml`)
+
+Aşağıdaki ayar profili **CachyOS** üzerinde şu sistemle test edilmiştir:
+- **CPU:** AMD Ryzen 5 7500F
+- **GPU:** PowerColor RX 6800 16GB
+- **RAM:** 16GB DDR5-6000
+
+Ayar dosyasını [`configs/grafik_ayarlari.toml`](configs/grafik_ayarlari.toml) konumundan indirip PengVIn Launcher üzerinden içe aktararak (import) doğrudan kullanabilirsiniz. Farklı bir ekran kartı veya VRAM kapasitesine sahipseniz çözünürlük ve doku ayarlarını kendi sisteminize göre düzenlemeniz önerilir.
+
+--
 ## Notlar ve Emeği Geçenler
 
 - Çeviri `.tsv` dosyalarının asıl emeği orijinal [@emretascii](https://github.com/emretascii)'nin Türkçe yama projesine aittir.
