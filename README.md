@@ -1,4 +1,4 @@
-# PengVIn Türkçe Yama (`tr_yama`)
+# PengVIn Türkçe Yama 1.0.1 (`tr_yama`)
 
 **Release Link:** [https://github.com/58zara/pengvin-turkce-yama/releases/tag/1.0.0](https://github.com/58zara/pengvin-turkce-yama/releases/tag/1.0.0)
 
@@ -56,7 +56,9 @@ Ayar dosyasını [`pengvin-settings.toml`](pengvin-settings.toml) konumundan ind
 - Bu sürümde PengVIn C++ hook yapısındaki donma/çökme sorunu iki aşamalı hook (`0x3758453` + `0x375845b`) ve struct içindeki `+0x08` string pointer yaması ile giderilmiştir.
 
 ---
-
+Change 1.0.1:
+https://github.com/emretascii/gta6-tr-yama/releases/tag/v1.0.2 ana çeviri dosyaları güncellendiği için pengVIn için uyumlu şekilde güncelleme yapılmıştır.
+--
 ## Yasal Uyarı
 
 Bu depo yalnızca açık kaynak bir proxy yükleyici ve topluluk Türkçe çeviri metinlerini içerir; hiçbir Rockstar Games ikili dosyası, `.rpf` arşivi veya telifli oyun verisi barındırmaz. Lisans: [MIT](LICENSE).
