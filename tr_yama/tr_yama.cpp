@@ -72,7 +72,7 @@ static void load_tsv_dir(const std::string& dir_path) {
             if (!text.empty() && text.back() == '\r') text.pop_back();
             uint32_t hash = static_cast<uint32_t>(std::strtoul(hex.c_str(), nullptr, 16));
             if (hash != 0) {
-                g_translations[hash] = apply_safe_font(text);
+                g_translations[hash] = text;
             }
         }
         ++files;
